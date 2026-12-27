@@ -1,0 +1,69 @@
+name: trafaret
+description: "Trafaret — premium car time stencil maker."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  gal: ^3.0.2
+  intl: ^0.20.3
+  path_provider: ^2.1.7
+  provider: ^6.1.6
+  share_plus: ^13.3.1
+  shared_preferences: ^2.5.6
+  uuid: ^4.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/DSEG-LICENSE.txt
+    - assets/fonts/OFL.txt
+
+  # Number styles are bundled so rendering is identical on every device and
+  # works fully offline.
+  fonts:
+    - family: ArchivoBlack
+      fonts:
+        - asset: assets/fonts/ArchivoBlack-Regular.ttf
+    - family: DSEG7
+      fonts:
+        - asset: assets/fonts/DSEG7Classic-Bold.ttf
+    - family: RussoOne
+      fonts:
+        - asset: assets/fonts/RussoOne-Regular.ttf
+    - family: Bungee
+      fonts:
+        - asset: assets/fonts/Bungee-Regular.ttf
+    - family: Oswald
+      fonts:
+        - asset: assets/fonts/Oswald-VF.ttf
+    - family: Outfit
+      fonts:
+        - asset: assets/fonts/Outfit-VF.ttf
+    - family: Orbitron
+      fonts:
+        - asset: assets/fonts/Orbitron-VF.ttf
+
+# App icons generated from assets/branding (see tool/brand).
+# Regenerate with: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/branding/icon_1024.png
+  remove_alpha_ios: true
+  adaptive_icon_background: "#0E1014"
+  adaptive_icon_foreground: assets/branding/icon_foreground_1024.png
+  min_sdk_android: 21
